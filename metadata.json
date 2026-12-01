@@ -1,0 +1,6 @@
+{
+  "name": "Banumurugan Idli Maavu",
+  "description": "Fresh stone-ground Idli Maavu and Dosa Maavu manufacturing, sales, and doorstep home delivery. Freshness in Every Drop, Softness in Every Idli!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
